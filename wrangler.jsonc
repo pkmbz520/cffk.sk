@@ -14,7 +14,7 @@
       "binding": "DB",
       "database_name": "cffk_db",
       "migrations_dir": "database/migrations",
-      // "database_id": "6ccaa772-9379-494a-8548-7a1bb74e30da" // 一键部署必须注释/
+      // "database_id": "d18da5a3-9dad-410c-b4e2-086aa1e3802d" // 一键部署必须注释/
     }
   ],
   "compatibility_flags": [
