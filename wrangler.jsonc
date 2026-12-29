@@ -14,18 +14,18 @@
       "binding": "DB",
       "database_name": "cffk_db",
       "migrations_dir": "database/migrations",
-      // "database_id": "d18da5a3-9dad-410c-b4e2-086aa1e3802d" // 一键部署必须注释/
+      "database_id": "d18da5a3-9dad-410c-b4e2-086aa1e3802d"
     }
   ],
   "compatibility_flags": [
     "nodejs_compat",
-     "global_fetch_strictly_public"
+    "global_fetch_strictly_public"
   ],
   "triggers": {
     "crons": ["* * * * *"]
   },
   "observability": {
-		"enabled": true,
-		"head_sampling_rate": 0.1
-	},
+    "enabled": true,
+    "head_sampling_rate": 0.1
+  }
 }
